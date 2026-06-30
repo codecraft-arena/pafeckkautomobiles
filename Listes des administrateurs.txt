@@ -1,0 +1,9 @@
+**Listes des administrateurs et leurs coordonnees**
+	
+Admin 1:
+	- Nom: Mvomo
+	- Prenom: Christian
+	- Nom d'utilisateur: pafeckk_admin
+	- E-mail: mvomochristian13@gmail.com
+	- Mot de passe: TMC1996
+	

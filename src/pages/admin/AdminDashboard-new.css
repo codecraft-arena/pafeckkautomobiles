@@ -1,0 +1,103 @@
+.admin-dashboard {
+  color: #fff;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 16px;
+}
+
+.tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: transparent;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.tab-btn:hover {
+  background: rgba(0, 120, 212, 0.1);
+  color: #fff;
+}
+
+.tab-btn.active {
+  background: rgba(0, 120, 212, 0.2);
+  color: var(--color-sky);
+  font-weight: bold;
+}
+
+.admin-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table thead tr {
+  border-bottom: 1px solid #333;
+}
+
+table th {
+  padding: 16px;
+  text-align: left;
+  color: #999;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+table td {
+  padding: 16px;
+  border-bottom: 1px solid #333;
+  color: #fff;
+}
+
+table tr:hover {
+  background: rgba(0, 120, 212, 0.05);
+}
+
+@media (max-width: 768px) {
+  table {
+    font-size: 12px;
+  }
+
+  table th,
+  table td {
+    padding: 8px;
+  }
+}

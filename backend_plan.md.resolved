@@ -1,0 +1,49 @@
+# Plan d'Implémentation : Backend & Base de Données (Phase 2)
+
+## 1. Architecture du Backend
+Le backend sera développé en **Node.js** avec le framework **Express.js**.
+- **Localisation** : Un dossier `backend` à la racine de votre projet actuel.
+- **Base de données** : **MySQL** (via le package `mysql2` pour supporter les promesses, idéal pour O2Switch).
+- **Sécurité & Auth** : `cors`, `dotenv` (variables d'environnement), `bcryptjs` (hachage des mots de passe admin) et `jsonwebtoken` (sessions sécurisées).
+
+## 2. Schéma de la Base de Données (MySQL)
+
+Nous allons créer 3 tables principales pour commencer :
+
+### Table `admins` (Gestionnaires du site)
+- `id` (INT, Primary Key)
+- `username` (VARCHAR)
+- `password_hash` (VARCHAR)
+
+### Table `products` (Catalogue Pièces, Lifestyle, Tech)
+- `id` (INT, Primary Key)
+- `name` (VARCHAR)
+- `category` (ENUM: 'auto', 'lifestyle', 'tech')
+- `price` (INT) - *Prix en FCFA*
+- `old_price` (INT, nullable)
+- `description` (TEXT)
+- `image_url` (VARCHAR)
+- `stock` (INT)
+- `is_featured` (BOOLEAN)
+- `created_at` (TIMESTAMP)
+
+### Table `orders` (Commandes des clients)
+- `id` (INT, Primary Key)
+- `customer_name` (VARCHAR)
+- `customer_email` (VARCHAR)
+- `customer_phone` (VARCHAR)
+- `total_amount` (INT)
+- `status` (ENUM: 'en_attente', 'validee', 'livree', 'annulee')
+- `created_at` (TIMESTAMP)
+
+*(Note : Nous pourrons ajouter une table `order_items` pour lier les commandes aux produits spécifiques).*
+
+## 3. Déploiement prévu (O2Switch)
+- Le frontend React sera buildé (HTML/CSS/JS statique) et placé dans le dossier public (ex: `public_html`).
+- Le backend Node.js tournera via le gestionnaire d'applications Node.js de cPanel (O2Switch) sur un port spécifique, avec un fichier `.env` contenant les accès à votre base de données MySQL O2Switch.
+
+## 4. Prochaines Étapes Immédiates
+1. **Initialisation** : Création du serveur Express (`server.js`) et connexion MySQL (`db.js`).
+2. **Création des Tables** : Script SQL pour générer les tables automatiquement.
+3. **Endpoints Produits (API)** : Créer les routes `GET /api/products` pour envoyer les produits de la base de données vers votre Frontend React (en remplaçant le faux fichier `products.js`).
+4. **Dashboard Admin** : Créer l'API pour que l'administrateur puisse ajouter/modifier/supprimer un produit, et mettre à jour le composant React `AdminDashboard`.

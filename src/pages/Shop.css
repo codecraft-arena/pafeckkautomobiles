@@ -1,0 +1,326 @@
+/* ===== SHOP PAGE ===== */
+.shop__header {
+  padding-top: 8rem;
+  padding-bottom: 3rem;
+  text-align: center;
+  background: 
+    radial-gradient(ellipse at 50% 0%, rgba(69, 123, 157, 0.12) 0%, transparent 60%),
+    var(--color-bg-primary);
+}
+
+.shop__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: var(--color-cream);
+  margin-bottom: 0.5rem;
+}
+
+.shop__subtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+}
+
+.shop__content {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2rem;
+  padding-bottom: 4rem;
+}
+
+/* Sidebar */
+/* Sidebar */
+.shop__sidebar {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.shop__sidebar-header {
+  padding: 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.shop__sidebar-header h2 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-cream);
+}
+
+.shop__sidebar-content {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.shop__filter-group {
+  margin-bottom: 0.5rem;
+}
+
+.shop__filter-title {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  margin-bottom: 0.85rem;
+  display: block;
+}
+
+/* Checkbox List */
+.shop__checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.shop__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  transition: all var(--transition-base);
+}
+
+.shop__checkbox:hover {
+  color: var(--color-cream);
+}
+
+.shop__checkbox input[type="checkbox"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  accent-color: var(--color-sky);
+}
+
+/* Univers Toggle */
+.shop__univers-toggle {
+  display: flex;
+  gap: 0.5rem;
+  background: #F1F5F9;
+  padding: 0.35rem;
+  border-radius: var(--radius-md);
+}
+
+.shop__univers-toggle .btn {
+  flex: 1;
+  padding: 0.5rem 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.shop__select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23EF4444' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+  background-color: #FFFFFF;
+}
+
+.shop__select option {
+  background: #FFFFFF;
+  color: var(--color-primary);
+}
+
+.shop__price-range {
+  padding-top: 0.25rem;
+}
+
+.shop__range-slider {
+  width: 100%;
+  height: 4px;
+  appearance: none;
+  background: var(--color-border);
+  border-radius: 4px;
+  outline: none;
+}
+
+.shop__range-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--radius-full);
+  background: var(--color-sky);
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.3);
+}
+
+/* Action Buttons */
+.shop__filter-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+/* Main */
+.shop__results-bar {
+  margin-bottom: 1.5rem;
+}
+
+.shop__results-count {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.shop__results-count strong {
+  color: var(--color-cream);
+}
+
+.shop__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Empty */
+.shop__empty {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.shop__empty-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.4;
+}
+
+.shop__empty h3 {
+  font-size: 1.25rem;
+  color: var(--color-cream);
+  margin-bottom: 0.5rem;
+}
+
+.shop__empty p {
+  color: var(--color-text-muted);
+  margin-bottom: 1.5rem;
+}
+
+/* Pagination */
+.shop__pagination {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pagination-numbers {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.pagination-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-coral);
+  color: var(--color-cream);
+  transform: translateY(-2px);
+}
+
+.pagination-btn.active {
+  background: var(--color-coral);
+  border-color: var(--color-coral);
+  color: white;
+  box-shadow: 0 4px 15px rgba(230, 57, 70, 0.3);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.pagination-nav {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.pagination-ellipsis {
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 8px;
+  color: var(--color-text-muted);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .shop__content {
+    grid-template-columns: 240px 1fr;
+  }
+
+  .shop__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .shop__content {
+    grid-template-columns: 1fr;
+  }
+
+  .shop__sidebar {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .shop__filter-group {
+    flex: 1;
+    min-width: 180px;
+  }
+
+  /* Back to 3 columns when sidebar collapses */
+  .shop__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .shop__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+
+  .shop__pagination {
+    gap: 0.25rem;
+  }
+
+  .pagination-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+
+  .pagination-numbers {
+    gap: 0.25rem;
+  }
+}
+
